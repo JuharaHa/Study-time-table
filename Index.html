@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Study Timetable</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📚 Student Study Timetable</h1>
+    <p id="datetime"></p>
+
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+        </tr>
+
+        <tr>
+            <td>8:00 - 9:00</td>
+            <td>Math</td>
+            <td>Science</td>
+            <td>English</td>
+            <td>Math</td>
+            <td>ICT</td>
+        </tr>
+
+        <tr>
+            <td>9:00 - 10:00</td>
+            <td>Physics</td>
+            <td>Math</td>
+            <td>Chemistry</td>
+            <td>English</td>
+            <td>Biology</td>
+        </tr>
+
+        <tr>
+            <td colspan="6" class="break">
+                🍽 Lunch Break (12:00 - 1:00 PM)
+            </td>
+        </tr>
+
+        <tr>
+            <td>1:00 - 2:00</td>
+            <td>Programming</td>
+            <td>ICT</td>
+            <td>Programming</td>
+            <td>Database</td>
+            <td>Project Work</td>
+        </tr>
+
+        <tr>
+            <td>2:00 - 3:00</td>
+            <td>Revision</td>
+            <td>Library</td>
+            <td>Group Study</td>
+            <td>Revision</td>
+            <td>Assignment</td>
+        </tr>
+    </table>
+
+    <div class="subject-box">
+        <h2>Add Your Favorite Subject</h2>
+
+        <input type="text" id="subject"
+               placeholder="Enter Subject Name">
+
+        <button onclick="addSubject()">
+            Add Subject
+        </button>
+
+        <p id="result"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
